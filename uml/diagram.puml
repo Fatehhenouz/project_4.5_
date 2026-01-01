@@ -1,0 +1,44 @@
+@startuml
+title Digital Library - Class Diagram
+
+class Book {
+  - book_id : int
+  - title : str
+  - author : str
+  - available : bool
+  + borrow_book() : bool
+  + return_book() : void
+  + __str__() : str
+}
+
+class User {
+  - user_id : int
+  - name : str
+  + __str__() : str
+}
+
+class Loan {
+  - book : Book
+  - user : User
+  + __str__() : str
+}
+
+class Library {
+  - books : list<Book>
+  - users : list<User>
+  - loans : list<Loan>
+  + add_book(book : Book) : void
+  + remove_book(book_id : int) : void
+  + add_user(user : User) : void
+  + borrow_book(book_id : int, user_id : int) : bool
+  + return_book(book_id : int) : bool
+  + display_status() : void
+}
+
+Library "1" -- "*" Book : has
+Library "1" -- "*" User : has
+Library "1" -- "*" Loan : uses
+Loan "1" -- "1" Book : book
+Loan "1" -- "1" User : user
+
+@enduml
