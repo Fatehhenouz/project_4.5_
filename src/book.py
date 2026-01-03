@@ -18,6 +18,6 @@ class Book:
         if self.available:
             status = "Available"
         else:
-            status = "Borrowed"
+            status = "Out"
         return f"[{self.book_id}] {self.title} - {self.author} ({status})"
 

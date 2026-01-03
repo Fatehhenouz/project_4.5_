@@ -4,11 +4,11 @@ from user import User
 
 library = Library()
 
-library.add_book(Book(1, "Python Programming", "Guido van Rossum"))
-library.add_book(Book(2, "Object Oriented Design", "Booch"))
+library.add_book(Book(1, "Introduction to Stochastic Differential Equations", "Bernt Øksendal"))
+library.add_book(Book(2, "Basics of Stochastic Differential Equations", "John Smith"))
 
-library.add_user(User(1, "Ali"))
-library.add_user(User(2, "Sara"))
+library.add_user(User(1, "Fateh"))
+library.add_user(User(2, "Hamada"))
 
 library.borrow_book(1, 1)
 
